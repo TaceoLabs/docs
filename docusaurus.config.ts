@@ -198,10 +198,6 @@ const config: Config = {
           title: "Community",
           items: [
             {
-              label: "Discord",
-              href: "https://taceo.io/discord",
-            },
-            {
               label: "X",
               href: "https://twitter.com/taceo_io",
             },
