@@ -20,6 +20,6 @@ Throughout the docs you will find many links to useful articles and talks, but i
 * [MPC-Enabled proof markets at ZK11](https://www.youtube.com/watch?v=4-W5nnsf9-A&pp=ygUMZGFuaWVsIGthbGVz)
 * [Workshop to get started with coCircom (and coNoir) at ZK12](https://www.youtube.com/watch?v=w2HJxrDE01k)
 
-Finally, if you have questions about anything here, we're always in the [discord](https://taceo.io/discord) to help you out.
+Finally, if you have questions about anything here, [email our team](mailto:hello@taceo.io) and we'll help you out.
 <!-- TACEO is creating the Compute Layer Security (CLS) protocol to make blockchain computation encrypted by default.
 The CLS enables every application to compute on private shared state. At its core will be an MPC-VM capable of producing collaborative SNARKs. -->

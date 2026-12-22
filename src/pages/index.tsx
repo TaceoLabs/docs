@@ -147,10 +147,6 @@ function GuidanceSection() {
               <p className={styles.quickLinkTitle}>Get In Touch</p>
               <div className={styles.quickLinkList}>
                 <ArrowLink
-                  to="https://taceo.io/discord"
-                  label="Join Discord"
-                />
-                <ArrowLink
                   to="mailto:partnerships@taceo.io"
                   label="Email the team"
                 />
@@ -165,7 +161,6 @@ function GuidanceSection() {
           <div className={styles.ctaLinks}>
             <ArrowLink to="https://taceo.io" label="Visit Website" />
             <ArrowLink to="https://core.taceo.io" label="Read our News" />
-            <ArrowLink to="https://taceo.io/discord" label="Ask Questions" />
           </div>
         </div>
       </div>
